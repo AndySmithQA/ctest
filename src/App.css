@@ -1,0 +1,246 @@
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 1rem 2rem;
+}
+
+.board-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+.board-header__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: min(100%, 220px);
+  flex: 1 1 200px;
+}
+
+.board-header__field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.board-header__field input[type='text'],
+.board-header__field input[type='date'] {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.kanban-board {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.new-task-form__fieldset {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+
+.new-task-form__legend {
+  padding: 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.new-task-form__error {
+  margin: 0 0 0.75rem;
+  padding: 0.5rem 0.65rem;
+  background: #fff3f0;
+  border: 1px solid #e8a090;
+  border-radius: 6px;
+  color: #8b2e1b;
+  font-size: 0.9rem;
+}
+
+.new-task-form__row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.new-task-form__row--split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.new-task-form__row label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.new-task-form__row input,
+.new-task-form__row textarea {
+  padding: 0.45rem 0.55rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+  width: 100%;
+}
+
+.new-task-form__submit {
+  margin-top: 0.25rem;
+  padding: 0.55rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.new-task-form__submit:hover {
+  background: #1d4ed8;
+}
+
+.kanban-board__columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (max-width: 767px) {
+  .kanban-board__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .new-task-form__row--split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.kanban-column {
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.75rem;
+  min-height: 120px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+.kanban-column__title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.kanban-column__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.task-card {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fafafa;
+}
+
+.task-card--ok {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.task-card--overdue {
+  border-color: #f87171;
+  background: #fef2f2;
+}
+
+.task-card--done {
+  border-color: #86efac;
+  background: #f0fdf4;
+  opacity: 0.92;
+}
+
+.task-card__name {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.task-card__desc {
+  margin: 0 0 0.6rem;
+  font-size: 0.88rem;
+  color: #4b5563;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  line-clamp: 6;
+  overflow: hidden;
+}
+
+.task-card__meta {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.35rem;
+  font-size: 0.75rem;
+}
+
+.task-card__meta dt {
+  margin: 0;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.task-card__meta dd {
+  margin: 0;
+  color: #111;
+}
+
+.task-card__actions {
+  margin-top: 0.65rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.task-card__actions button {
+  padding: 0.4rem 0.75rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #94a3b8;
+  background: #fff;
+  cursor: pointer;
+}
+
+.task-card__actions button:hover {
+  background: #f1f5f9;
+}
+
+.task-card--done .task-card__actions {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .task-card__meta {
+    grid-template-columns: 1fr;
+  }
+}
