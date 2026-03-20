@@ -1,5 +1,7 @@
 # React + Vite
 
+Project governance (principles and gates) lives in [`.specify/memory/constitution.md`](.specify/memory/constitution.md).
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
